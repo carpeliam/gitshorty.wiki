@@ -7,10 +7,11 @@ USAGE:
    sc [global options] command [command options]
 
 VERSION:
-   0.0.1
+   0.0.2
 
 COMMANDS:
    browse   open story associated with current branch in web browser
+   clean    delete local branches associated with delivered stories
    help, h  Shows a list of commands or help for one command
 
 GLOBAL OPTIONS:
@@ -29,4 +30,20 @@ USAGE:
 
 OPTIONS:
    --help, -h  show help
+```
+
+## Clean
+```
+NAME:
+   sc clean - delete local branches associated with delivered stories
+
+USAGE:
+   sc clean [command options]
+
+OPTIONS:
+   --confirm, -c, -y  auto-confirm deletion, without prompting (default: false)
+   --dry-run          print out branches that would be deleted (default: false)
+   --local            delete local branches (default: true)
+   --remote           delete remote branches (default: false)
+   --help, -h         show help
 ```
