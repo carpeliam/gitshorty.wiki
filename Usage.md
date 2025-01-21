@@ -47,3 +47,16 @@ OPTIONS:
    --remote           delete remote branches (default: false)
    --help, -h         show help
 ```
+
+## Tasks
+```
+NAME:
+   sc tasks - display tasks associated with the current branch's story
+
+USAGE:
+   sc tasks [command options]
+
+OPTIONS:
+   --interactive  check tasks off as you complete them (default: true)
+   --help, -h     show help
+```
